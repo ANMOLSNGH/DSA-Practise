@@ -1,49 +1,53 @@
 class Solution {
 public:
-    vector<int>parent;
-    vector<int>rank;
-
-    int find(int u) {
-        if(u==parent[u]) return u;
-        return parent[u]  = find(parent[u]);
-    }
-
-    void unioni(int x,int y) {
-        int parent_x = find(x);
-        int parent_y = find(y);
-        if(parent_x==parent_y) return;
-
-        if(rank[parent_x]>=rank[parent_y]) {
-            parent[parent_y] = parent_x;
-            rank[parent_x]++;
+    class DSU {
+        vector<int> parent, rank;
+    public:
+        DSU(int n) : parent(n), rank(n, 0) {
+            iota(parent.begin(), parent.end(), 0);
         }
-        else {
-            parent[parent_x] = parent_y;
-            rank[parent_y]++;
+
+        int find(int x) {
+            while (x != parent[x]) {
+                parent[x] = parent[parent[x]];
+                x = parent[x];
+            }
+            return x;
         }
-    }
+
+        void unite(int x, int y) {
+            x = find(x);
+            y = find(y);
+            if (x == y) return;
+
+            if (rank[x] < rank[y]) swap(x, y);
+            parent[y] = x;
+            if (rank[x] == rank[y]) rank[x]++;
+        }
+    };
+
     string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
         int n = s.size();
-        parent.assign(n,0);
-        rank.assign(n,0);
-        for(int i = 0;i<n;i++) parent[i] = i;
-        for(auto ele : pairs) {
-            unioni(ele[0],ele[1]);
+        DSU dsu(n);
+
+        for (const auto& p : pairs) {
+            dsu.unite(p[0], p[1]);
         }
 
-        unordered_map<int,vector<int>>mpp;
-        for(int i = 0;i<n;i++) {
-            mpp[find(i)].push_back(i);
+        unordered_map<int, vector<int>> mpp;
+        for (int i = 0; i < n; i++) {
+            mpp[dsu.find(i)].push_back(i);
         }
 
-        for(auto &p : mpp) {
-            string temp = "";
-            for(int i : p.second) temp += s[i];
-            sort(temp.begin(),temp.end());
+        for (auto& [root, indices] : mpp) {
+            string temp;
+            temp.reserve(indices.size());
+            for (int i : indices) temp += s[i];
+
+            sort(temp.begin(), temp.end());
             int k = 0;
-            for(int i : p.second) s[i] = temp[k++];
+            for (int i : indices) s[i] = temp[k++];
         }
-
         return s;
     }
 };
