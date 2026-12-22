@@ -1,47 +1,30 @@
-#include <vector>
-#include <numeric>
-
-using namespace std;
-
 class Solution {
 public:
     int countGoodArrays(vector<int>& nums) {
-        const int MOD = 1e9 + 7;
+        int n = nums.size();
+        int MOD = 1e9 + 7;
+        int maxVal = *max_element(nums.begin(), nums.end());
+
+     
+        vector<vector<long long>> dp(n, vector<long long>(maxVal + 1, 0));
+
         
-        // Base case: for index 0, every value from 1 to nums[0] has 1 way.
-        // Index v directly represents value v (index 0 is unused).
-        vector<long long> prev(nums[0] + 1, 1);
-        prev[0] = 0;
+        for (int i = 1; i <= nums[0]; i++) {
+            dp[0][i] = 1;
+        }
 
-        for (size_t i = 1; i < nums.size(); ++i) {
-            int limit = nums[i];
-            int prev_limit = prev.size() - 1;
-            vector<long long> curr(limit + 1, 0);
-
-            for (int v = 1; v <= limit; ++v) {
-                long long ways = 0;
-
-                if (v - 1 >= 1 && v - 1 <= prev_limit) {
-                    ways += prev[v - 1];
-                }
-                if (v <= prev_limit) {
-                    ways += prev[v];
-                }
-                if (v + 1 <= prev_limit) {
-                    ways += prev[v + 1];
-                }
-
-                curr[v] = ways % MOD;
+        for (int i = 1; i < n; i++) {
+            for (int j = 1; j <= nums[i]; j++) {
+                if (j - 1 >= 1) dp[i][j] = (dp[i][j] + dp[i - 1][j - 1]) % MOD;
+                dp[i][j] = (dp[i][j] + dp[i - 1][j]) % MOD;
+                if (j + 1 <= maxVal) dp[i][j] = (dp[i][j] + dp[i - 1][j + 1]) % MOD;
             }
-
-            prev = move(curr);
         }
 
         long long ans = 0;
-        for (long long ways : prev) {
-            ans = (ans + ways) % MOD;
+        for (int i = 1; i <= nums[n - 1]; i++) {
+            ans = (ans + dp[n - 1][i]) % MOD;
         }
-
-        return static_cast<int>(ans);
+        return ans;
     }
 };
