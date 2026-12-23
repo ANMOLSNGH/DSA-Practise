@@ -1,33 +1,29 @@
 class TreeAncestor {
 public:
     int colms;
-    vector<vector<int>>ancestor;
+    vector<vector<int>>dp;
     TreeAncestor(int n, vector<int>& parent) {
-        colms = 0;
+        colms = 32 - __builtin_clz(n);
+        dp = vector<vector<int>>(n,vector<int>(colms,-1));
+        for(int i = 0;i<n;i++) dp[i][0] = parent[i];
 
-        while((1<<colms)<=n) colms++;
-
-        ancestor = vector<vector<int>>(n,vector<int>(colms,-1));
-
-        for(int i = 0;i<n;i++) ancestor[i][0] = parent[i];
-
-        for(int j = 1;j<colms;j++) {
-            for(int i = 0;i<n;i++) {
-                if(ancestor[i][j-1]!=-1) {
-                    ancestor[i][j] = ancestor[ancestor[i][j-1]][j-1];
-                }
+        for(int i = 1;i<colms;i++) {
+            for(int j = 0;j<n;j++) {
+                if(dp[j][i-1]!=-1)
+                dp[j][i] = dp[dp[j][i-1]][i-1];
             }
         }
+
     }
     
     int getKthAncestor(int node, int k) {
-        for(int i = 0;i<colms;i++) {
+         for(int i = 0;i<colms;i++) {
             if(k&(1<<i)) {
-                node = ancestor[node][i];
+                node = dp[node][i];
                 if(node==-1) return -1;
             }
-        }
-        return node;
+         }
+         return node;
     }
 };
 
