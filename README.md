@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 | [4057-number-of-intersecting-interval-pairs-ii](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/4057-number-of-intersecting-interval-pairs-ii) |
 | [4058-maximum-pulse-value-after-one-subarray-rotation](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/4058-maximum-pulse-value-after-one-subarray-rotation) |
+| [4100-minimum-cost-path-with-even-xor-parity](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/4100-minimum-cost-path-with-even-xor-parity) |
 ## Math
 |  |
 | ------- |
@@ -579,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/4016-maximum-area-of-two-non-overlapping-square-submatrices) |
 | [4050-minimum-days-to-score-exactly-n-points](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/4050-minimum-days-to-score-exactly-n-points) |
 | [4058-maximum-pulse-value-after-one-subarray-rotation](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/4058-maximum-pulse-value-after-one-subarray-rotation) |
+| [4100-minimum-cost-path-with-even-xor-parity](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/4100-minimum-cost-path-with-even-xor-parity) |
 ## Backtracking
 |  |
 | ------- |
@@ -695,6 +697,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [4100-minimum-cost-path-with-even-xor-parity](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/4100-minimum-cost-path-with-even-xor-parity) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -723,6 +726,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [4100-minimum-cost-path-with-even-xor-parity](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/4100-minimum-cost-path-with-even-xor-parity) |
 ## Union-Find
 |  |
 | ------- |
@@ -835,6 +839,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [4100-minimum-cost-path-with-even-xor-parity](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/4100-minimum-cost-path-with-even-xor-parity) |
 ## Segment Tree
 |  |
 | ------- |
