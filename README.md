@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3501-maximize-active-section-with-trade-ii](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3529-count-cells-in-overlapping-horizontal-and-vertical-substrings](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -434,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3501-maximize-active-section-with-trade-ii](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3529-count-cells-in-overlapping-horizontal-and-vertical-substrings](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -790,6 +792,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/1463-cherry-pickup-ii) |
 | [1765-map-of-highest-peak](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/1765-map-of-highest-peak) |
+| [3529-count-cells-in-overlapping-horizontal-and-vertical-substrings](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3665-twisted-mirror-path-count) |
@@ -959,11 +962,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1392-longest-happy-prefix](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/1392-longest-happy-prefix) |
+| [3529-count-cells-in-overlapping-horizontal-and-vertical-substrings](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings) |
 ## Hash Function
 |  |
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1392-longest-happy-prefix](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/1392-longest-happy-prefix) |
+| [3529-count-cells-in-overlapping-horizontal-and-vertical-substrings](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings) |
 ## Trie
 |  |
 | ------- |
@@ -1112,6 +1117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1392-longest-happy-prefix](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/1392-longest-happy-prefix) |
 | [2301-match-substring-after-replacement](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/2301-match-substring-after-replacement) |
+| [3529-count-cells-in-overlapping-horizontal-and-vertical-substrings](https://github.com/ANMOLSNGH/DSA-Practise/tree/master/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings) |
 ## Z Algorithm
 |  |
 | ------- |
