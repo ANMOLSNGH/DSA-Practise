@@ -22,30 +22,37 @@ public:
             }
         }
         merge_t.push_back({start,end});
-        
-
-        int cnt = 0;
-        int indx = 0;
-        int covered = -1;
-
-        for(auto&merge : merge_t) {
-            int l = merge[0] , r = merge[1];
-            while(covered<r) {
-                int start = max(covered,l);
-                int end = covered;
-
-                while(indx<n&&a[indx][0]<=start) {
-                    end = max(end,a[indx][1]);
-                    indx++;
+        int j = 0;
+        int l = -1 , r = -1;
+        int count = 0;
+        for(int i = 0;i<merge_t.size();i++) {
+            int left = merge_t[i][0];
+            int right = merge_t[i][1];
+            if(r>=right) continue;
+            if(r>=left) {
+                l = r;
+            }
+            else {
+                l = left;
+            }
+            while(j<n&&l>=a[j][0]) {
+                r = max(r,a[j][1]);
+                j++;
+            }
+            if(r<left) return -1;
+            count++;
+            while(r<right) {
+                int maxi = r;
+                while(j<n&&r>=a[j][0]) {
+                    maxi = max(maxi,a[j][1]);
+                    j++;
                 }
-                if(end<=covered) return -1;
-                covered = end;
-                cnt++;
+                if(maxi<=r) return -1;
+                r = maxi;
+                count++;
             }
         }
-        return cnt;
-
-        
+        return count;
 
     }
 };
